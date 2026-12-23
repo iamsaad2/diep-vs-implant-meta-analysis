@@ -1,0 +1,50 @@
+"outcome","study","diep_events","diep_total","implant_events","implant_total"
+"Hematoma","Benditte-Klepetko",1,18,0,17
+"Hematoma","Camara-Perez",4,40,3,51
+"Hematoma","Kato",5,84,9,196
+"Hematoma","Kim",0,35,2,70
+"Hematoma","Lagares-Borrego",0,67,3,67
+"Hematoma","Lee KT",3,312,15,1162
+"Hematoma","Timman",7,75,2,69
+"Hematoma","Wilkins",22,365,56,1615
+"Hematoma","Wolska",4,103,2,103
+"Seroma","Camara-Perez",5,40,2,51
+"Seroma","Kim",0,35,0,70
+"Seroma","Lagares-Borrego",1,67,1,67
+"Seroma","Timman",2,75,0,69
+"Seroma","Wilkins",0,365,47,1615
+"Pulmonary embolism","Wilkins",4,365,4,1615
+"Pulmonary embolism","Wolska",3,103,0,103
+"Wound infection","Benditte-Klepetko",0,18,1,17
+"Wound infection","Bennett",27,390,159,1525
+"Wound infection","Camara-Perez",1,40,2,51
+"Wound infection","Kato",3,84,7,196
+"Wound infection","Kim",0,35,8,70
+"Wound infection","Lagares-Borrego",3,67,5,67
+"Wound infection","Lee KT",2,312,43,1162
+"Wound infection","Timman",2,75,16,69
+"Wound infection","Wijayanayagam",0,10,4,25
+"Reoperation","Benditte-Klepetko",2,18,2,17
+"Reoperation","Bennett",114,390,236,1525
+"Reoperation","Han",8,48,7,52
+"Reoperation","Lee KT",14,312,112,1162
+"Reoperation","Tallroth",11,44,1,29
+"Reoperation","Timman",22,75,28,69
+"Reoperation","Tønseth",7,29,0,21
+"Reconstruction failure","Benditte-Klepetko",1,18,0,17
+"Reconstruction failure","Bennett",5,390,108,1525
+"Reconstruction failure","Camara-Perez",0,40,0,51
+"Reconstruction failure","Kim",0,35,11,70
+"Reconstruction failure","Lee KT",2,312,64,1162
+"Reconstruction failure","Timman",1,75,9,69
+"Reconstruction failure","Wolska",4,103,6,103
+"Skin flap necrosis","Kato",9,84,10,196
+"Skin flap necrosis","Wijayanayagam",2,10,4,25
+"Skin flap necrosis","Wilkins",28,365,107,1615
+"Skin flap necrosis","Wolska",2,103,5,103
+"Wound dehiscence","Camara-Perez",5,40,0,51
+"Wound dehiscence","Gopie",16,79,6,66
+"Wound dehiscence","Kim",1,35,12,70
+"Wound dehiscence","Lagares-Borrego",4,67,0,67
+"Wound dehiscence","Wilkins",13,365,26,1615
+"Wound dehiscence","Wolska",3,103,0,103

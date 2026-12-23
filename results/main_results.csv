@@ -1,0 +1,10 @@
+"analysis","estimate","ci_lower","ci_upper","p_value","i2_percent"
+"Hematoma",1.56,1.06,2.29,0.0231,0
+"Seroma",1.02,0.13,7.66,0.988,61
+"Pulmonary embolism",4.86,1.38,17.14,0.0139,0
+"Wound infection",0.38,0.2,0.73,0.00373,37
+"Reoperation",1.33,0.61,2.92,0.47,82
+"Reconstruction failure",0.22,0.1,0.47,0.00012,28
+"Skin flap necrosis",1.23,0.85,1.79,0.275,0
+"Wound dehiscence",2.39,0.8,7.13,0.117,61
+"Breast satisfaction",0.69,0.49,0.88,3.48e-12,0
